@@ -11,7 +11,7 @@ jobs:
         with:
           node-version: 22
       - name: Unzip project
-        run: unzip -o jumma-video1.zip -d project
+        run: unzip -o "jumma-video(1).zip" -d project
       - name: Install
         working-directory: project
         run: npm ci
@@ -20,5 +20,5 @@ jobs:
         run: npm run render
       - uses: actions/upload-artifact@v4
         with:
-          name: jumma-video(1)
+          name: jumma-video
           path: project/out/video.mp4
